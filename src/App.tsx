@@ -1069,7 +1069,7 @@ export default function App() {
       >
         <Callout lead="Local browser processing" tone="info">
           {isExampleData
-            ? `Showing the built-in example dataset (50 synthetic bank findings across 15 hosts using real CVEs). Upload or paste your own CSV export below to replace it; it is processed only in your browser and never transmitted or stored.`
+            ? `Showing the built-in example dataset (50 synthetic bank findings across 21 hosts using real CVEs). Upload or paste your own CSV export below to replace it; it is processed only in your browser and never transmitted or stored.`
             : `Analyzing pasted CSV data locally in your browser (${parsed.findings.length} findings from ${parsed.rawCount} rows). Nothing is transmitted off-device.`}
         </Callout>
 
